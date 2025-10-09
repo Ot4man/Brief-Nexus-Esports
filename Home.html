@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nexus Esports - The Ultimate Gaming Experience</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./assets/styles.css">
@@ -65,11 +66,28 @@
                <a href="signin.html"> <button class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button></a>
                 <a href="signup.html"> <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button></a>
                 <button class="md:hidden text-xl mobile-menu-button">
-                    <i class="fas fa-bars"></i>
+                    <i class="fas fa-bars">menu</i>
                 </button>
             </div>
         </div>
     </nav>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden">
+        <button class="mobile-menu-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="Home.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="games.html">Games</a>
+        <a href="teams.html">Teams</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="contact.html">Contact</a>
+        <div class="flex items-center space-x-4">
+               <a href="signin.html"> <button class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button></a>
+                <a href="signup.html"> <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button></a>
+                
+            </div>
+    </div>
         <!-- Hero Section -->
     <section id="home" class="pt-24 pb-16 md:pt-32 md:pb-24 relative overflow-hidden">
         <div class="absolute top-0 left-0 w-full h-full opacity-20">
@@ -148,8 +166,8 @@
             </div>
         </div>
     </footer>
-
-    <script src="./assets/script.js"></script>
+<script src="assets/script.js"></script>
+    
 </body>
 </html>
 
