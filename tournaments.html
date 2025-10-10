@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nexus Esports - The Ultimate Gaming Experience</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="./assets/styles.css">
     <script>
         tailwind.config = {
@@ -43,6 +46,7 @@
     </script>
 
 </head>
+
 <body class="font-inter">
     <!-- Navigation -->
     <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
@@ -51,25 +55,29 @@
                 <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
             </div>
             <div class="hidden md:flex space-x-8">
-               <a href="Home.html" class="nav-link">Home</a>
+                <a href="Home.html" class="nav-link">Home</a>
                 <a href="features.html" class="nav-link">Features</a>
                 <a href="games.html" class="nav-link">Games</a>
                 <a href="teams.html" class="nav-link">Teams</a>
                 <a href="tournaments.html" class="nav-link">Tournaments</a>
+                        <a href="event.html" class="nav-link">Event</a>
+
                 <a href="contact.html" class="nav-link">Contact</a>
-                
+
             </div>
-           <div class="flex items-center space-x-4">
-              
-               <a href="signin.html"> <button class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button></a>
-                <a href="signup.html"> <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button></a>
+            <div class="flex items-center space-x-4">
+
+                <a href="signin.html"> <button
+                        class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button></a>
+                <a href="signup.html"> <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign
+                        Up</button></a>
                 <button class="md:hidden text-xl mobile-menu-button">
                     <i class="fas fa-bars" aria-label="menu"></i>
                 </button>
             </div>
         </div>
     </nav>
-       <!-- Mobile Menu -->
+    <!-- Mobile Menu -->
     <div class="mobile-menu hidden">
         <button class="mobile-menu-close">
             <i class="fas fa-times"></i>
@@ -81,17 +89,21 @@
         <a href="tournaments.html">Tournaments</a>
         <a href="contact.html">Contact</a>
         <div class="flex items-center space-x-4">
-               <a href="signin.html"> <button class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button></a>
-                <a href="signup.html"> <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button></a>
-               
-            </div>
+            <a href="signin.html"> <button
+                    class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button></a>
+            <a href="signup.html"> <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign
+                    Up</button></a>
+
+        </div>
     </div>
-<!-- Tournaments Section -->
+    <!-- Tournaments Section -->
     <section id="tournaments" class="py-16 bg-card-bg/30">
         <div class="container mx-auto px-6">
-            <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">UPCOMING TOURNAMENTS</h2>
-            <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">Don't miss out on the biggest esports events with massive prize pools.</p>
-            
+            <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">UPCOMING TOURNAMENTS
+            </h2>
+            <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">Don't miss out on the biggest esports events
+                with massive prize pools.</p>
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div class="bg-dark-bg rounded-xl overflow-hidden card-hover border border-gray-800">
                     <div class="p-6">
@@ -100,14 +112,24 @@
                                 <h3 class="text-xl font-bold mb-1">Nexus Championship 2025</h3>
                                 <p class="text-gray-400">Valorant • $500,000 Prize Pool</p>
                             </div>
-                            <span class="px-3 py-1 bg-neon-purple text-dark-bg rounded-full text-sm font-bold">LIVE</span>
+                            <span
+                                class="px-3 py-1 bg-neon-purple text-dark-bg rounded-full text-sm font-bold">LIVE</span>
                         </div>
                         <div class="flex items-center mb-4">
                             <div class="flex -space-x-2">
-                                <div class="w-8 h-8 rounded-full bg-neon-blue border-2 border-dark-bg overflow-hidden"><img src="https://as2.ftcdn.net/v2/jpg/06/22/08/85/1000_F_622088529_YHbPyFLMH7dKjLWX5eljCySkvBU4uZ4H.jpg" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
-                                <div class="w-8 h-8 rounded-full bg-neon-purple border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Team_Spirit_new_em.svg" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
-                                <div class="w-8 h-8 rounded-full bg-green-500 border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Woltrex.eu.jpg" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
-                                <div class="w-8 h-8 rounded-full bg-yellow-500 border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Rewind_Gaming_Logo.png" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div class="w-8 h-8 rounded-full bg-neon-blue border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://as2.ftcdn.net/v2/jpg/06/22/08/85/1000_F_622088529_YHbPyFLMH7dKjLWX5eljCySkvBU4uZ4H.jpg"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div
+                                    class="w-8 h-8 rounded-full bg-neon-purple border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/Team_Spirit_new_em.svg"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div class="w-8 h-8 rounded-full bg-green-500 border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Woltrex.eu.jpg"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div class="w-8 h-8 rounded-full bg-yellow-500 border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Rewind_Gaming_Logo.png"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
                             </div>
                             <span class="ml-2 text-gray-400">128 teams registered</span>
                         </div>
@@ -117,7 +139,8 @@
                                 <p class="text-xl font-bold">2 days, 4 hours</p>
                             </div>
                             <a href="signup.html">
-                            <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Register Now</button></a>
+                                <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Register
+                                    Now</button></a>
                         </div>
                     </div>
                 </div>
@@ -128,14 +151,24 @@
                                 <h3 class="text-xl font-bold mb-1">ZeroPoint League 2025</h3>
                                 <p class="text-gray-400">World War Z Team • $400,000 Prize Pool</p>
                             </div>
-                            <span class="px-3 py-1 bg-neon-purple text-dark-bg rounded-full text-sm font-bold">LIVE</span>
+                            <span
+                                class="px-3 py-1 bg-neon-purple text-dark-bg rounded-full text-sm font-bold">LIVE</span>
                         </div>
                         <div class="flex items-center mb-4">
                             <div class="flex -space-x-2">
-                                <div class="w-8 h-8 rounded-full bg-neon-blue border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/ARS_LETTER_LOGO_DESIGN.jpg" alt=""></div>
-                                <div class="w-8 h-8 rounded-full bg-neon-purple border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Blackbull%2C_el_futuro_de_los_videojuegos.png" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
-                                <div class="w-8 h-8 rounded-full bg-green-500 border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_Gaming_logo.png" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
-                                <div class="w-8 h-8 rounded-full bg-yellow-500 border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Fantastic_Logo.png/250px-Fantastic_Logo.png" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div class="w-8 h-8 rounded-full bg-neon-blue border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/ARS_LETTER_LOGO_DESIGN.jpg"
+                                        alt=""></div>
+                                <div
+                                    class="w-8 h-8 rounded-full bg-neon-purple border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Blackbull%2C_el_futuro_de_los_videojuegos.png"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div class="w-8 h-8 rounded-full bg-green-500 border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Edward_Gaming_logo.png"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div class="w-8 h-8 rounded-full bg-yellow-500 border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Fantastic_Logo.png/250px-Fantastic_Logo.png"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
                             </div>
                             <span class="ml-2 text-gray-400">106 teams registered</span>
                         </div>
@@ -145,11 +178,12 @@
                                 <p class="text-xl font-bold">1 days, 4 hours</p>
                             </div>
                             <a href="signup.html">
-                            <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Register Now</button></a>
+                                <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Register
+                                    Now</button></a>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="bg-dark-bg rounded-xl overflow-hidden card-hover border border-gray-800">
                     <div class="p-6">
                         <div class="flex justify-between items-start mb-4">
@@ -157,21 +191,26 @@
                                 <h3 class="text-xl font-bold mb-1">Global Esports Cup</h3>
                                 <p class="text-gray-400">CS:GO • $250,000 Prize Pool</p>
                             </div>
-                            <span class="px-3 py-1 bg-neon-blue text-dark-bg rounded-full text-sm font-bold">UPCOMING</span>
+                            <span
+                                class="px-3 py-1 bg-neon-blue text-dark-bg rounded-full text-sm font-bold">UPCOMING</span>
                         </div>
                         <div class="flex items-center mb-4">
                             <div class="flex -space-x-2">
                                 <div class="w-8 h-8 rounded-full bg-red-500 border-2 border-dark-bg overflow-hidden">
-                                  <img src="https://wallpapercave.com/wp/wp6401423.jpg" alt="Shadow Wolves" class="w-full h-full object-cover">
-     
-                                </div>
-                                <div class="w-8 h-8 rounded-full bg-blue-500 border-2 border-dark-bg overflow-hidden">                            
-                                    <img src="https://as1.ftcdn.net/v2/jpg/11/29/44/28/1000_F_1129442845_5IH53sJFGzbnIrVl90By8OzthqFDRver.jpg" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
-                                <div class="w-8 h-8 rounded-full bg-purple-500 border-2 border-dark-bg overflow-hidden">
-                                     <img src="https://as2.ftcdn.net/v2/jpg/06/22/08/85/1000_F_622088529_YHbPyFLMH7dKjLWX5eljCySkvBU4uZ4H.jpg" alt="Shadow Wolves" class="w-full h-full object-cover">
+                                    <img src="https://wallpapercave.com/wp/wp6401423.jpg" alt="Shadow Wolves"
+                                        class="w-full h-full object-cover">
 
                                 </div>
-                               
+                                <div class="w-8 h-8 rounded-full bg-blue-500 border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://as1.ftcdn.net/v2/jpg/11/29/44/28/1000_F_1129442845_5IH53sJFGzbnIrVl90By8OzthqFDRver.jpg"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover">
+                                </div>
+                                <div class="w-8 h-8 rounded-full bg-purple-500 border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://as2.ftcdn.net/v2/jpg/06/22/08/85/1000_F_622088529_YHbPyFLMH7dKjLWX5eljCySkvBU4uZ4H.jpg"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover">
+
+                                </div>
+
                             </div>
                             <span class="ml-2 text-gray-400">64 teams registered</span>
                         </div>
@@ -180,8 +219,9 @@
                                 <p class="text-gray-400">Starts in</p>
                                 <p class="text-xl font-bold">7 days, 22 hours</p>
                             </div>
-                            <a href="signup.html">  
-                            <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Register Now</button></a>
+                            <a href="signup.html">
+                                <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Register
+                                    Now</button></a>
                         </div>
                     </div>
                 </div>
@@ -192,13 +232,20 @@
                                 <h3 class="text-xl font-bold mb-1">Quantum Arena </h3>
                                 <p class="text-gray-400">Fortnite • $300,000 Prize Pool</p>
                             </div>
-                            <span class="px-3 py-1 bg-neon-blue text-dark-bg rounded-full text-sm font-bold">UPCOMING</span>
+                            <span
+                                class="px-3 py-1 bg-neon-blue text-dark-bg rounded-full text-sm font-bold">UPCOMING</span>
                         </div>
                         <div class="flex items-center mb-4">
                             <div class="flex -space-x-2">
-                                <div class="w-8 h-8 rounded-full bg-red-500 border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Logomsy.png" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
-                                <div class="w-8 h-8 rounded-full bg-blue-500 border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/NOB%C3%AF_GAMING_LOGO.png/1024px-NOB%C3%AF_GAMING_LOGO.png" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
-                                <div class="w-8 h-8 rounded-full bg-purple-500 border-2 border-dark-bg overflow-hidden"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/LOGOWIKIESPORT.png/1024px-LOGOWIKIESPORT.png" alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div class="w-8 h-8 rounded-full bg-red-500 border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Logomsy.png"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div class="w-8 h-8 rounded-full bg-blue-500 border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/NOB%C3%AF_GAMING_LOGO.png/1024px-NOB%C3%AF_GAMING_LOGO.png"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
+                                <div class="w-8 h-8 rounded-full bg-purple-500 border-2 border-dark-bg overflow-hidden">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/LOGOWIKIESPORT.png/1024px-LOGOWIKIESPORT.png"
+                                        alt="Shadow Wolves" class="w-full h-full object-cover"></div>
                             </div>
                             <span class="ml-2 text-gray-400">71 teams registered</span>
                         </div>
@@ -207,19 +254,73 @@
                                 <p class="text-gray-400">Starts in</p>
                                 <p class="text-xl font-bold">11 days, 12 hours</p>
                             </div>
-                            <a href="signup.html">  
-                            <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Register Now</button></a>
+                            <a href="signup.html">
+                                <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Register
+                                    Now</button></a>
                         </div>
                     </div>
                 </div>
-                
+
             </div>
         </div>
     </section>
 
+<section id="features" class="py-16 ">
+  <div class="container mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">
+      Sponsors
+    </h2>
+    <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">
+      We provide the ultimate platform for gamers to compete, connect, and grow in the esports ecosystem.
+    </p>
 
-    
-        <!-- Footer -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      
+      <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
+                    <div class="w-14 h-14 rounded-lg bg-white flex items-center justify-center mb-4">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Intel_logo_(2006-2020).svg"
+            alt="Intel Logo"
+            class="w-10 h-10 object-contain"
+          />
+        </div>
+        <h3 class="text-xl font-bold text-center mb-2">Intel</h3>
+      </div>
+
+      
+     <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
+                    <div class="w-14 h-14 rounded-lg bg-black flex items-center justify-center mb-4">
+          <img
+            src="https://static.vecteezy.com/system/resources/previews/020/336/203/non_2x/xbox-logo-xbox-icon-free-free-vector.jpg"
+            alt="Xbox Logo"
+            class="w-12 h-12 object-contain"
+          />
+        </div>
+        <h3 class="text-xl font-bold text-center mb-2">Xbox</h3>
+      </div>
+
+      
+      <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
+                    <div class="w-14 h-14 rounded-lg  flex items-center justify-center mb-4">
+          <img
+            src="https://images.icon-icons.com/3041/PNG/512/twitch_logo_icon_189242.png"
+            alt="Twitch Logo"
+            class="w-12 h-12 object-contain"
+          />
+        </div>
+        <h3 class="text-xl font-bold text-center mb-2">Twitch</h3>
+      </div>
+      <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
+                    <div class="w-14 h-14 rounded-lg bg-white flex items-center justify-center mb-4">
+                        <img src="https://esportsinsider.com/wp-content/uploads/2022/02/ESI-Illustrations-9-1024x614.png" alt="RiotLogo">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">Riot Games</h3>
+                </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Footer -->
     <footer class="py-12 bg-card-bg border-t border-gray-800">
         <div class="container mx-auto px-6">
             <div class="flex flex-col md:flex-row justify-between items-center">
@@ -228,19 +329,20 @@
                     <p class="text-gray-400 mt-2">The future of competitive gaming</p>
                 </div>
                 <div class="flex space-x-6">
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="Twitter" class="text-gray-400 hover:text-neon-blue transition-colors duration-300 ">
                         <i class="fab fa-twitter text-xl"></i>
+                        
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="Discord" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-discord text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#"  aria-label="Instagram" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-instagram text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="Twitch" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-twitch text-xl"></i>
                     </a>
-                    <a href="#" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                    <a href="#" aria-label="Youtube" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
                         <i class="fab fa-youtube text-xl"></i>
                     </a>
                 </div>
@@ -253,4 +355,5 @@
 
     <script src="./assets/script.js"></script>
 </body>
+
 </html>
