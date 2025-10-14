@@ -3,9 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="Best web site">
+    <meta name="description" content="Best web site">
 
     <title>Nexus Esports - The Ultimate Gaming Experience</title>
+    <link rel="preload" as="image" href="./assets/images/teamphoenix.webp" fetchpriority="high">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -43,7 +44,6 @@
             }
         }
     </script>
-
 </head>
 <body class="font-inter">
     <!-- Navigation -->
@@ -53,30 +53,34 @@
                 <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
             </div>
             <div class="hidden md:flex space-x-8">
-               <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html" class="nav-link">Home</a>
                 <a href="features.html" class="nav-link">Features</a>
                 <a href="games.html" class="nav-link">Games</a>
                 <a href="teams.html" class="nav-link">Teams</a>
                 <a href="tournaments.html" class="nav-link">Tournaments</a>
-                        <a href="event.html" class="nav-link">Event</a>
-
+                <a href="event.html" class="nav-link">Event</a>
                 <a href="contact.html" class="nav-link">Contact</a>
-                
-                
             </div>
-             <div class="flex items-center space-x-4">
-              
-               <a href="signin.html"> <button class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button></a>
-                <a href="signup.html"> <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button></a>
+            <div class="flex items-center space-x-4">
+                <a href="signin.html">
+                    <button class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
+                </a>
+                <a href="signup.html">
+                    <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
+                </a>
                 <button class="md:hidden text-xl mobile-menu-button">
-                     <i class="fas fa-bars" aria-label="menu"></i>
+                    <i class="fas fa-bars" aria-label="menu"></i>
                 </button>
             </div>
         </div>
     </nav>
- <!-- Mobile Menu -->
+
+    <!-- Mobile Menu -->
     <div class="mobile-menu hidden">
-        <button class="mobile-menu-close">
+       <button class="mobile-menu-close" aria-label="Close menu">
+    <i class="fas fa-times" aria-hidden="true"></i>
+</button>
+
             <i class="fas fa-times"></i>
         </button>
         <a href="index.html">Home</a>
@@ -86,12 +90,16 @@
         <a href="tournaments.html">Tournaments</a>
         <a href="contact.html">Contact</a>
         <div class="flex items-center space-x-4">
-               <a href="signin.html"> <button class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button></a>
-                <a href="signup.html"> <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button></a>
-                
-            </div>
+            <a href="signin.html">
+                <button class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</button>
+            </a>
+            <a href="signup.html">
+                <button class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</button>
+            </a>
+        </div>
     </div>
-<!-- Teams Section -->
+
+    <!-- Teams Section -->
     <section id="teams" class="py-16">
         <div class="container mx-auto px-6">
             <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">TOP TEAMS</h2>
@@ -100,10 +108,9 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
                     <div class="h-48 bg-gradient-to-r from-blue-500 to-purple-600 relative">
-                    <img src="./assets/images/teamphoenix.jpg" alt="Team Phoenix" class="w-full h-full object-cover">
-
+                        <img src="./assets/images/teamphoenix.webp" alt="Team Phoenix" class="w-full h-full object-cover" fetchpriority="high">
                         <div class="absolute -bottom-10 left-1/2 transform -translate-x-1/2 w-20 h-20 rounded-full bg-dark-bg border-4 border-neon-blue overflow-hidden">
-                            <img src="./assets/images/phoenix.avif" alt="Team Phoenix" class="w-full h-full object-cover">
+                            <img src="./assets/images/phoenix.webp" alt="Team Phoenix" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <div class="pt-12 pb-6 px-6 text-center">
@@ -115,11 +122,11 @@
                         </div>
                     </div>
                 </div>
-                
+
+               
                 <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
                     <div class="h-48 bg-gradient-to-r from-green-500 to-blue-600 relative">
-                                                    <img src="./assets/images/woleve.jpg" alt="Shadow Wolves" class="w-full h-full object-cover">
-
+                        <img src="./assets/images/woleve.webp" alt="Shadow Wolves" class="w-full h-full object-cover">
                         <div class="absolute -bottom-10 left-1/2 transform -translate-x-1/2 w-20 h-20 rounded-full bg-dark-bg border-4 border-neon-blue overflow-hidden">
                             <img src="./assets/images/redwolf.webp" alt="Shadow Wolves" class="w-full h-full object-cover">
                         </div>
@@ -133,13 +140,12 @@
                         </div>
                     </div>
                 </div>
-                
-                <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
-                    <div class="h-48  relative">
-                                                    <img src="./assets/images/dragon.jpg" alt="Dragon Fury" class="w-full h-full object-cover">
 
+                <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
+                    <div class="h-48 relative">
+                        <img src="./assets/images/dragon.svg" alt="Dragon Fury" class="w-full h-full object-cover">
                         <div class="absolute -bottom-10 left-1/2 transform -translate-x-1/2 w-20 h-20 rounded-full bg-dark-bg border-4 border-neon-blue overflow-hidden">
-                            <img src="./assets/images/bluedragon.jpg" alt="Dragon Fury" class="w-full h-full object-cover">
+                            <img src="./assets/images/bluedragon.webp" alt="Dragon Fury" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <div class="pt-12 pb-6 px-6 text-center">
@@ -151,46 +157,46 @@
                         </div>
                     </div>
                 </div>
-                 <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
-                    <div class="h-48 bg-gradient-to-r from-green-500 to-blue-600 relative">
-                                                    <img src="./assets/images/reaper.webp" alt="Shadow Wolves" class="w-full h-full object-cover">
 
+                <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
+                    <div class="h-48 bg-gradient-to-r from-green-500 to-blue-600 relative">
+                        <img src="./assets/images/reaper.webp" alt="Void Reapers" class="w-full h-full object-cover">
                         <div class="absolute -bottom-10 left-1/2 transform -translate-x-1/2 w-20 h-20 rounded-full bg-dark-bg border-4 border-neon-blue overflow-hidden">
-                            <img src="https://as1.ftcdn.net/jpg/05/58/42/44/1000_F_558424423_nz10yh64GTvxne5aVZLGlyESRocTYIxb.jpg" alt="Shadow Wolves" class="w-full h-full object-cover">
+                            <img src="https://as1.ftcdn.net/jpg/05/58/42/44/1000_F_558424423_nz10yh64GTvxne5aVZLGlyESRocTYIxb.jpg" alt="Void Reapers" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <div class="pt-12 pb-6 px-6 text-center">
                         <h3 class="text-xl font-bold mb-2">Void Reapers</h3>
-                        <p class="text-gray-400 mb-4"> Professional The Finals Team </p>
+                        <p class="text-gray-400 mb-4">Professional The Finals Team</p>
                         <div class="flex justify-center space-x-4">
                             <span class="px-3 py-1 bg-dark-bg rounded-full text-sm">#1 YOUCODE</span>
                             <span class="px-3 py-1 bg-dark-bg rounded-full text-sm">The Best</span>
                         </div>
                     </div>
                 </div>
-                 <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
-                    <div class="h-48 bg-gradient-to-r from-green-500 to-blue-600 relative">
-                                                    <img src="https://wallpaperaccess.com/full/2020588.jpg" alt="Shadow Wolves" class="w-full h-full object-cover">
 
+                <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
+                    <div class="h-48 bg-gradient-to-r from-green-500 to-blue-600 relative">
+                        <img src="./assets/images/warz.webp" alt="Zombie Zone" class="w-full h-full object-cover">
                         <div class="absolute -bottom-10 left-1/2 transform -translate-x-1/2 w-20 h-20 rounded-full bg-dark-bg border-4 border-neon-blue overflow-hidden">
-                            <img src="https://as2.ftcdn.net/v2/jpg/06/22/08/85/1000_F_622088529_YHbPyFLMH7dKjLWX5eljCySkvBU4uZ4H.jpg" alt="Shadow Wolves" class="w-full h-full object-cover">
+                            <img src="./assets/images/zombie.webp" alt="Zombie Zone" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <div class="pt-12 pb-6 px-6 text-center">
                         <h3 class="text-xl font-bold mb-2">Zombie Zone</h3>
-                        <p class="text-gray-400 mb-4">Professional World War Z Team </p>
+                        <p class="text-gray-400 mb-4">Professional World War Z Team</p>
                         <div class="flex justify-center space-x-4">
                             <span class="px-3 py-1 bg-dark-bg rounded-full text-sm">#2 WD</span>
                             <span class="px-3 py-1 bg-dark-bg rounded-full text-sm">2024 Title Defenders</span>
                         </div>
                     </div>
                 </div>
-                 <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
-                    <div class="h-48 bg-gradient-to-r from-green-500 to-blue-600 relative">
-                                                    <img src="https://wallpapercave.com/wp/wp6401423.jpg" alt="Shadow Wolves" class="w-full h-full object-cover">
 
+                <div class="bg-card-bg rounded-xl overflow-hidden card-hover border border-gray-800">
+                    <div class="h-48 bg-gradient-to-r from-green-500 to-blue-600 relative">
+                        <img src="./assets/images/ravengirl.webp" alt="Black Raven" class="w-full h-full object-cover">
                         <div class="absolute -bottom-10 left-1/2 transform -translate-x-1/2 w-20 h-20 rounded-full bg-dark-bg border-4 border-neon-blue overflow-hidden">
-                            <img src="https://as1.ftcdn.net/v2/jpg/11/29/44/28/1000_F_1129442845_5IH53sJFGzbnIrVl90By8OzthqFDRver.jpg" alt="Shadow Wolves" class="w-full h-full object-cover">
+                            <img src="./assets/images/blackravennn.webp" alt="Black Raven" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <div class="pt-12 pb-6 px-6 text-center">
@@ -206,7 +212,7 @@
         </div>
     </section>      
 
-<!-- CTA Section -->
+    <!-- CTA Section -->
     <section class="py-16 relative overflow-hidden">
         <div class="absolute top-0 left-0 w-full h-full opacity-20">
             <div class="absolute top-1/3 left-1/4 w-96 h-96 rounded-full bg-neon-purple blur-3xl animate-pulse"></div>
@@ -216,64 +222,50 @@
             <h2 class="text-3xl md:text-4xl font-orbitron font-bold mb-6">READY TO COMPETE?</h2>
             <p class="text-xl text-gray-300 max-w-2xl mx-auto mb-8">Join thousands of players and teams competing in the world's fastest growing esports platform.</p>
             <a href="signup.html">
-            <button class="px-8 py-3 rounded-lg btn-primary text-dark-bg font-bold text-lg animate-glow">Create Your Account Now</button></a>
+                <button class="px-8 py-3 rounded-lg btn-primary text-dark-bg font-bold text-lg animate-glow">Create Your Account Now</button>
+            </a>
         </div>
     </section>
-    <section id="features" class="py-16 ">
-  <div class="container mx-auto px-6">
-    <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">
-      Sponsors
-    </h2>
-    <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">
-      We provide the ultimate platform for gamers to compete, connect, and grow in the esports ecosystem.
-    </p>
 
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-      
-      <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
+    <!-- Sponsors Section -->
+    <section id="features" class="py-16">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-orbitron font-bold text-center mb-4 section-title">Sponsors</h2>
+            <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">We provide the ultimate platform for gamers to compete, connect, and grow in the esports ecosystem.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
                     <div class="w-14 h-14 rounded-lg bg-white flex items-center justify-center mb-4">
-          <img
-            src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Intel_logo_(2006-2020).svg"
-            alt="Intel Logo"
-            class="w-10 h-10 object-contain"
-          />
-        </div>
-        <h3 class="text-xl font-bold text-center mb-2">Intel</h3>
-      </div>
+                        <img src="./assets/images/Inteel.svg" alt="Intel Logo" class="w-10 h-10 object-contain">
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Intel</h3>
+                </div>
 
-      
-     <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
+                <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
                     <div class="w-14 h-14 rounded-lg bg-black flex items-center justify-center mb-4">
-          <img
-            src="https://static.vecteezy.com/system/resources/previews/020/336/203/non_2x/xbox-logo-xbox-icon-free-free-vector.jpg"
-            alt="Xbox Logo"
-            class="w-12 h-12 object-contain"
-          />
-        </div>
-        <h3 class="text-xl font-bold text-center mb-2">Xbox</h3>
-      </div>
+                        <img src="./assets/images/Xbox_Logo.svg" alt="Xbox Logo" class="w-12 h-12 object-contain">
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Xbox</h3>
+                </div>
 
-      
-      <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
-                    <div class="w-14 h-14 rounded-lg  flex items-center justify-center mb-4">
-          <img
-            src="https://images.icon-icons.com/3041/PNG/512/twitch_logo_icon_189242.png"
-            alt="Twitch Logo"
-            class="w-12 h-12 object-contain"
-          />
-        </div>
-        <h3 class="text-xl font-bold text-center mb-2">Twitch</h3>
-      </div>
-      <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
+                <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
+                    <div class="w-14 h-14 rounded-lg flex items-center justify-center mb-4">
+                        <img src="./assets/images/twitch-tile.svg" alt="Twitch Logo" class="w-12 h-12 object-contain">
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-2">Twitch</h3>
+                </div>
+
+                <div class="bg-dark-bg p-6 rounded-xl card-hover border border-gray-800 grid items-center justify-center">
                     <div class="w-14 h-14 rounded-lg bg-white flex items-center justify-center mb-4">
-                        <img src="https://esportsinsider.com/wp-content/uploads/2022/02/ESI-Illustrations-9-1024x614.png" alt="RiotLogo">
+                        <img src="./assets/images/Riot_Games_2022.svg" alt="RiotLogo">
                     </div>
                     <h3 class="text-xl font-bold mb-2 text-center">Riot Games</h3>
                 </div>
-    </div>
-  </div>
-</section>
-      <!-- Footer -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer class="py-12 bg-card-bg border-t border-gray-800">
         <div class="container mx-auto px-6">
             <div class="flex flex-col md:flex-row justify-between items-center">
@@ -282,30 +274,4 @@
                     <p class="text-gray-400 mt-2">The future of competitive gaming</p>
                 </div>
                 <div class="flex space-x-6">
-                    <a href="#" aria-label="Twitter" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
-                        <i class="fab fa-twitter text-xl"></i>
-                        
-                    </a>
-                    <a href="#"aria-label="Discord" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
-                        <i class="fab fa-discord text-xl"></i>
-                    </a>
-                    <a href="#"  aria-label="Instagram" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
-                        <i class="fab fa-instagram text-xl"></i>
-                    </a>
-                    <a href="#" aria-label="Twitch" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
-                        <i class="fab fa-twitch text-xl"></i>
-                    </a>
-                    <a href="#" aria-label="Youtube" class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
-                        <i class="fab fa-youtube text-xl"></i>
-                    </a>
-                </div>
-            </div>
-            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2023 Nexus Esports. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="./assets/script.js"></script>
-</body>
-</html>
+                    <a href="#" aria-label="Twitter" class="text-gray-400 hover:text-neon-blue
